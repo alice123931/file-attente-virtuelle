@@ -10,7 +10,9 @@
 
 <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
     <div class="container">
-        <a class="navbar-brand fw-bold" href="/">🎫 File Virtuelle</a>
+        <a class="navbar-brand" href="/">
+    <img src="{{ asset('images/logo.svg') }}" alt="QueueEase" height="40">
+</a>
         <div class="ms-auto d-flex gap-2">
             @auth
                 <span class="navbar-text text-white me-2">
