@@ -3,6 +3,9 @@
 @section('content')
 
 <h2 class="mb-4">Files d'attente disponibles</h2>
+<p class="text-muted mb-4">
+    Choisissez votre file et réservez votre place en un clic !
+</p>
 
 <div class="row">
     @forelse($files as $file)
@@ -18,8 +21,8 @@
                     @csrf
                     <input type="hidden" name="file_attente_id" value="{{ $file->id }}">
                     <button type="submit" class="btn btn-primary w-100">
-                        Prendre ma place
-                    </button>
+    🎫 Prendre ma place
+</button>
                 </form>
             </div>
         </div>

@@ -23,7 +23,6 @@
                 <button type="submit" class="btn btn-sm btn-danger"
                     onclick="return confirm('Supprimer cette file ?')">Supprimer</button>
             </form>
-        </div>
     </div>
     <div class="card-body">
         @forelse($file->tickets as $ticket)
