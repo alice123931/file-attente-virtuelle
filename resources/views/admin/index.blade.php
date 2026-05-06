@@ -3,7 +3,8 @@
 @section('content')
 
 <div class="d-flex justify-content-between align-items-center mb-4">
-    <h2>Dashboard Admin</h2>
+    <h2>Dashboard Admin — QueueEase</h2>
+<p class="text-muted">Gérez vos files d'attente en temps réel</p>
     <a href="{{ route('admin.files.create') }}" class="btn btn-primary">+ Nouvelle File</a>
 </div>
 
